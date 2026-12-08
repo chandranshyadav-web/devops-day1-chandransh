@@ -16,3 +16,15 @@ for Day 1 of DevOps training.
 ## Application
 
 A simple Python application that prints Hello DevOps.
+
+## Project Setup
+
+### Prerequisites
+- Git
+- Required project dependencies
+
+### Installation
+Clone the repository and install the required dependencies.
+
+### Running Locally
+Follow the project-specific instructions to start the application.
